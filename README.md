@@ -1,5 +1,13 @@
-# 💫 About Me:
-🔭 Hi, I’m Darya, a Computer Engineering student passionate about front-end development. I enjoy building responsive and user-friendly web applications using HTML, CSS, and JavaScript. I’m continuously improving my skills by creating projects and learning new technologies.
+#  About Me:
+Hi, I’m Darya Kordeh :wave:
+
+:mortar_board: Computer Engineering Student
+🤖 Interested in Artificial Intelligence & Machine Learning
+:computer: Exploring Python, Data Science, and Web Development
+
+I’m a Computer Engineering student passionate about building software, solving problems, and exploring the world of Artificial Intelligence.
+
+Currently, I’m focusing on improving my Python skills, learning Machine Learning concepts, and developing practical projects that combine programming with real-world applications.
 
 
 ## 🌐 Socials:
