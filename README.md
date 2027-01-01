@@ -1,12 +1,14 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=daryakordeh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=daryakordeh&mode=dark&v=2026-11-11" width="100%" alt="Darya Kordeh's repositories as a metro map, one line per language" />
+</picture>
 
-<img src="./assets/header.svg" width="100%" alt="Darya Kordeh" />
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-</div>
-
-## 🙋‍♀️ About Me
-
-I'm a **Computer Engineering** undergraduate who learns by building. My current focus is front-end development, and my next destinations are **AI / ML** and **Cybersecurity**.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=daryakordeh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=daryakordeh&mode=dark&v=2026-11-11" width="100%" alt="About Darya Kordeh: Computer Engineering Student | AI &amp;amp; Machine Learning Enthusiast | Python Developer | Front-End Developer" />
+</picture>
 
 ## 🛠️ Languages & Skills
 
@@ -16,29 +18,20 @@ I'm a **Computer Engineering** undergraduate who learns by building. My current 
 
 </div>
 
-## 🚇 My Code Metro
 
-<img src="./assets/metro.svg" width="100%" alt="Metro map of my skills and projects" />
+<a href="https://github.com/DaryaKordeh/plus-void-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=0&r=plus-void-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=0&r=plus-void-game&mode=dark&v=2026-11-11" width="49%" alt="plus-void-game: Dodge bouncers, chasers, orbiters, and spinning blades across 20 neon levels. No build step, no frameworks—just open and play." /></picture></a> <a href="https://github.com/DaryaKordeh/jofteyab-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=1&r=jofteyab-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=1&r=jofteyab-game&mode=dark&v=2026-11-11" width="49%" alt="jofteyab-game: A small Persian memory card game for kids, built with plain HTML, CSS, and JavaScript." /></picture></a>
+<a href="https://github.com/DaryaKordeh/study-tracker"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=2&r=study-tracker&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=2&r=study-tracker&mode=dark&v=2026-11-11" width="49%" alt="study-tracker: Study Tracker is a simple, command-line-based application for logging study time. It allows you to record study sessions, view the total time spent on each subject, and stay motivated by tracking your consecutive days of study. Data is automatically saved to a JSON file." /></picture></a> <a href="https://github.com/DaryaKordeh/friendly-fiesta"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=3&r=friendly-fiesta&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=3&r=friendly-fiesta&mode=dark&v=2026-11-11" width="49%" alt="friendly-fiesta: " /></picture></a>
 
-## 🎫 Station Guide
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=daryakordeh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=daryakordeh&mode=dark&v=2026-11-11" width="100%" alt="Languages: HTML, CSS, JavaScript, Python" />
+</picture>
 
-| Station | What you'll find | Line |
-|---|---|---|
-| [Sofreh Jahan](https://github.com/DaryaKordeh?tab=repositories&q=sofreh) | Recipes from around the world | HTML / CSS |
-| [CodeBloom](https://github.com/DaryaKordeh?tab=repositories&q=codebloom) | A creative JavaScript experiment | JavaScript |
-| [Quack](https://github.com/DaryaKordeh?tab=repositories&q=quack) | A rubber duck debugger | JavaScript |
-| [App Tracker](https://github.com/DaryaKordeh?tab=repositories&q=application) | Organises Master's applications | JavaScript |
-| [MovieScope](https://github.com/DaryaKordeh?tab=repositories&q=moviescope) | Iranian film and series analysis | Python |
-| [Admission AI](https://github.com/DaryaKordeh?tab=repositories&q=admission) | Graduate admission predictor | Python |
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=daryakordeh&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=daryakordeh&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## 📊 Live Traffic
+<a href="https://github.com/daryakordeh">GitHub</a> · <a href="https://x.com/darya_kordeh">X</a>
 
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DaryaKordeh&theme=tokyonight" width="100%" alt="GitHub profile details" />
-
-<img src="https://streak-stats.demolab.com?user=DaryaKordeh&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-### 🚉 Thanks for riding along!
-
-</div>
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
