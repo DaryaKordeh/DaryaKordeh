@@ -20,9 +20,6 @@
 <br>
 
 
-<a href="https://github.com/DaryaKordeh/plus-void-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=0&r=plus-void-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=0&r=plus-void-game&mode=dark&v=2026-11-11" width="49%" alt="plus-void-game: Dodge bouncers, chasers, orbiters, and spinning blades across 20 neon levels. No build step, no frameworks—just open and play." /></picture></a> <a href="https://github.com/DaryaKordeh/jofteyab-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=1&r=jofteyab-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=1&r=jofteyab-game&mode=dark&v=2026-11-11" width="49%" alt="jofteyab-game: A small Persian memory card game for kids, built with plain HTML, CSS, and JavaScript." /></picture></a>
-
-
 
 <a href="https://github.com/daryakordeh">GitHub</a> · <a href="https://x.com/darya_kordeh">X</a>
 
