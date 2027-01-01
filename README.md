@@ -1,5 +1,5 @@
 #  About Me:
-Hi, I’m Darya Kordeh :wave:
+Hi, I’m Darya Kordeh 
 
 :mortar_board: Computer Engineering Student
 🤖 Interested in Artificial Intelligence & Machine Learning
