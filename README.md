@@ -14,7 +14,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,sklearn,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Python, scikit-learn, Git, GitHub, VS Code" />
+<img src="https://skillicons.dev/icons?i=html,css,js,py,sklearn,fastapi,pandas,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Python, scikit-learn, Git, GitHub, VS Code" />
 
 </div>
 <br>
