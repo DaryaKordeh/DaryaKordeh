@@ -23,4 +23,3 @@
 
 <a href="https://github.com/daryakordeh">GitHub</a> · <a href="https://x.com/darya_kordeh">X</a>
 
-<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
