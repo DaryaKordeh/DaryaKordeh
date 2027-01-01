@@ -10,13 +10,14 @@
   <img src="https://www.gitskins.com/api/section/metro-about?username=daryakordeh&mode=dark&v=2026-11-11" width="100%" alt="About Darya Kordeh: Computer Engineering Student | AI &amp;amp; Machine Learning Enthusiast | Python Developer | Front-End Developer" />
 </picture>
 
-## 🛠️ Languages & Skills
+##  Languages & Skills
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,py,sklearn,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, Python, scikit-learn, Git, GitHub, VS Code" />
 
 </div>
+<br>
 
 
 <a href="https://github.com/DaryaKordeh/plus-void-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=0&r=plus-void-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=0&r=plus-void-game&mode=dark&v=2026-11-11" width="49%" alt="plus-void-game: Dodge bouncers, chasers, orbiters, and spinning blades across 20 neon levels. No build step, no frameworks—just open and play." /></picture></a> <a href="https://github.com/DaryaKordeh/jofteyab-game"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=1&r=jofteyab-game&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=daryakordeh&i=1&r=jofteyab-game&mode=dark&v=2026-11-11" width="49%" alt="jofteyab-game: A small Persian memory card game for kids, built with plain HTML, CSS, and JavaScript." /></picture></a>
